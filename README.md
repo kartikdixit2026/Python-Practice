@@ -1,1 +1,6 @@
-# Python-Practice
+# Python Practice
+
+Learning Python from scratch: basics, OOPs, file handling, error handling, NumPy, Matplotlib.
+
+## Files
+- passedavg.py: used list comprehension to calculate the average marks of passed students
