@@ -8,3 +8,4 @@ Learning Python from scratch: basics, OOPs, file handling, error handling, NumPy
 - carclass.py: car class with display and price update
 - classandinheritance.py: parent vehicle class with 2-wheeler and 4-wheeler children
 - avengersclass.py: avenger class with power and skill children, tracking members in class lists
+- studentrecords.py: writes student data to a text file and reads it back
